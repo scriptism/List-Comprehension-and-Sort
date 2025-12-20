@@ -1,6 +1,6 @@
 # list comprehention and sorting – Simple
 
-A tiny command-line .... app that teaches list comprehention and sorting lists.
+A tiny command-line app that deals with list comprehention and sorting lists.
 
 ## How to run
 
