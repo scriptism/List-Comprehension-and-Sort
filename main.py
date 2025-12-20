@@ -5,7 +5,7 @@ for x in fruits:
   if "e" in x:
     newlist.append(x)
 print(newlist)
-# or in one line
+# or in oneliner
 newlist = [x for x in fruits if "a" in x]
 print(newlist)
 
